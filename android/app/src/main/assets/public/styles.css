@@ -1,0 +1,90 @@
+/* MCPI native screens — shared stylesheet.
+   Navy #0f2a4a / gold #c9a227, matching the app icon.
+   All content on these pages is local (no network needed to read
+   it); the live website and Member Sign-In are one tap away. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0f2a4a;
+  color: #fff;
+  min-height: 100vh;
+  padding-bottom: 84px;
+}
+a { color: #c9a227; }
+
+/* Header */
+header { padding: 26px 20px 8px; text-align: center; }
+.badge {
+  display: inline-block; background: #c9a227; color: #0f2a4a;
+  font-weight: 800; border-radius: 999px; padding: 8px 16px;
+  letter-spacing: .08em; font-size: 14px;
+}
+h1 { font-size: 24px; margin: 14px 0 4px; line-height: 1.25; }
+.tagline { color: #d7e3f0; margin: 0 0 8px; line-height: 1.5; font-size: 15px; }
+.hero { font-size: 20px; color: #c9a227; margin: 10px 0 4px; font-weight: 800; line-height: 1.3; }
+
+/* Action buttons — on every screen */
+.actions { margin: 14px 20px; }
+.actions a {
+  display: block; text-align: center; text-decoration: none;
+  font-weight: 700; padding: 13px; border-radius: 10px; margin-top: 8px;
+  font-size: 15px;
+}
+.actions a.primary { background: #c9a227; color: #0f2a4a; }
+.actions a.secondary { background: transparent; color: #fff; border: 2px solid #c9a227; }
+
+/* Content cards */
+.card {
+  margin: 14px 20px; background: #163a63; border-radius: 14px;
+  padding: 16px; line-height: 1.6; font-size: 15px;
+}
+.card h2 { margin: 0 0 8px; font-size: 18px; color: #fff; }
+.card h3 { margin: 14px 0 4px; font-size: 15px; color: #c9a227; }
+.card p { margin: 0 0 10px; color: #e6eef7; }
+.card p:last-child { margin-bottom: 0; }
+.card ul { margin: 0; padding-left: 20px; color: #e6eef7; }
+.card li { margin-bottom: 8px; }
+.card li strong { color: #fff; }
+.gold-box {
+  margin: 14px 20px; background: #c9a227; color: #0f2a4a;
+  border-radius: 14px; padding: 16px; text-align: center;
+}
+.gold-box h2 { margin: 0 0 6px; font-size: 18px; }
+.gold-box p { margin: 0 0 8px; font-size: 14px; line-height: 1.55; }
+.gold-box ul { list-style: none; margin: 0 0 10px; padding: 0; font-size: 14px; line-height: 1.7; text-align: left; }
+.gold-box a.inline { color: #0f2a4a; text-decoration: underline; }
+
+/* Section headings + grids */
+h2.section {
+  font-size: 13px; letter-spacing: .1em; text-transform: uppercase;
+  color: #9db4cc; margin: 22px 20px 10px;
+}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 20px; }
+.grid a {
+  display: block; background: #163a63; color: #fff; text-decoration: none;
+  padding: 14px; border-radius: 12px; font-weight: 600; font-size: 15px; line-height: 1.35;
+}
+.grid a small { display: block; font-weight: 400; color: #9db4cc; font-size: 12px; margin-top: 3px; }
+.grid .wide { grid-column: 1 / -1; }
+.ministry {
+  display: block; background: #163a63; color: #fff; border-radius: 12px;
+  padding: 16px; margin: 0 20px 10px; font-weight: 700; font-size: 16px;
+  border-left: 4px solid #c9a227;
+}
+.note { font-size: 13px; color: #9db4cc; line-height: 1.55; padding: 0 20px; }
+.note a { color: #c9a227; }
+footer { padding: 6px 20px 0; font-size: 13px; color: #9db4cc; line-height: 1.6; text-align: center; }
+footer a { color: #c9a227; }
+
+/* Bottom tab bar — fixed on every screen */
+nav.tabs {
+  position: fixed; left: 0; right: 0; bottom: 0;
+  background: #0a1f38; border-top: 1px solid #1e4a76;
+  display: flex; padding-bottom: env(safe-area-inset-bottom);
+}
+nav.tabs a {
+  flex: 1; text-align: center; color: #d7e3f0; text-decoration: none;
+  font-size: 11px; font-weight: 600; padding: 12px 1px;
+}
+nav.tabs a.active { color: #c9a227; }

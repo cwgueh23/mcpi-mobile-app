@@ -1,0 +1,25 @@
+{
+  "author": "",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/ios": "^8.6.2"
+  },
+  "description": "Miracle Chapel of Praise International mobile app \u2014 Capacitor wrapper around the MCPI website (mcpichurch.org) with a link to Member Sign-In at mcpi.tech.",
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "name": "mcpi-mobile-app",
+  "scripts": {
+    "assets": "capacitor-assets generate --iconBackgroundColor=\"#0f2a4a\" --splashBackgroundColor=\"#0f2a4a\"",
+    "open:android": "cap open android",
+    "open:ios": "cap open ios",
+    "sync": "cap sync"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
